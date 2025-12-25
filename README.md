@@ -19,12 +19,6 @@
 - Argon2 (Password Hashing)
 - JWT Authentication
 
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js v18+
-- MySQL Server
-
 ### 1. Setup Database
 
 ```bash
@@ -92,17 +86,3 @@ After seeding, you can login with:
 | GET | `/api/recommend/predictions` | Get all predictions |
 | GET | `/api/recommend/:userId` | Get recommendations |
 
-## 🧮 Algorithm
-
-Uses **Euclidean Distance** for similarity calculation:
-
-```
-d(u,v) = √Σ(r_u,i - r_v,i)²
-similarity = 1 / (1 + distance)
-```
-
-Predictions use **Weighted Average**:
-
-```
-predicted = Σ(similarity × rating) / Σ(similarity)
-```
