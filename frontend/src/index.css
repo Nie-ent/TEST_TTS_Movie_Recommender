@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* DaisyUI Theme Configuration */
+@plugin "daisyui" {
+  themes: dark, light, synthwave;
+}
+
+/* Custom styles */
+body {
+  min-height: 100vh;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, oklch(0.3 0.2 270) 0%, oklch(0.2 0.15 300) 100%);
+}
